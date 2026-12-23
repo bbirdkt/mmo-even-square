@@ -1,3 +1,3 @@
 {"role":"user","content":"Build a Python 3.13 program that reads one line of space-separated integers from stdin and writes the sum of squares of even integers."}
-{"role":"assistant","content":"I will read the line, filter even integers, square them and sum."}
-{"role":"assistant","tool":"write","path":"main.py","content":"import sys\ndata = sys.stdin.read().split()\ntotal = 0\nfor tok in data:\n    n = int(tok)\n    if n % 2 == 0:\n        total += n * n\nsys.stdout.write(str(total))"}
+{"role":"assistant","content":"I will read the line, filter even integers, square them and sum.","tool_calls":[{"id":"call_1","type":"function","function":{"name":"write","arguments":"{\"path\": \"main.py\", \"content\": \"import sys\\ndata = sys.stdin.read().split()\\ntotal = 0\\nfor tok in data:\\n    n = int(tok)\\n    if n % 2 == 0:\\n        total += n * n\\nsys.stdout.write(str(total))\"}"}}]}
+{"role":"tool","tool_call_id":"call_1","content":"wrote main.py"}
